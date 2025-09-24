@@ -1,0 +1,100 @@
+/* Layout */
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.app-container h1 {
+  margin: 0 0 1rem;
+  text-align: center;
+}
+
+/* Filter */
+.filter {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.filter-field input {
+  padding: 0.5rem 0.75rem;
+}
+
+/* Add form */
+.add-movie-form {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.add-movie-form .form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.add-movie-form input,
+.add-movie-form textarea {
+  padding: 0.5rem 0.75rem;
+}
+
+.add-movie-form .form-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Movies */
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.movie-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-card .poster {
+  width: 100%;
+  aspect-ratio: 2/3;
+  overflow: hidden;
+  background: #111;
+}
+
+.movie-card .poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.movie-card .details {
+  padding: 0.75rem;
+}
+
+.movie-card .title {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.movie-card .rating {
+  color: #ffcd3c;
+  margin-bottom: 0.5rem;
+}
+
+.empty {
+  opacity: 0.8;
+}
