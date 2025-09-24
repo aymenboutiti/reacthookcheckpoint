@@ -1,6 +1,8 @@
+import { Link } from 'react-router-dom'
+
 export function MovieCard({ movie }) {
   return (
-    <div className="movie-card">
+    <Link to={`/movie/${movie.id}`} className="movie-card">
       <div className="poster">
         <img src={movie.posterURL} alt={`${movie.title} poster`} />
       </div>
@@ -9,7 +11,7 @@ export function MovieCard({ movie }) {
         <div className="rating">{'⭐'.repeat(movie.rating)}{'☆'.repeat(5 - movie.rating)}</div>
         {movie.description && <p className="description">{movie.description}</p>}
       </div>
-    </div>
+    </Link>
   )
 }
 
